@@ -1,0 +1,7 @@
+[graph]
+#超点数
+n = 10
+edge_prob = 0.4
+weight_min = 1
+weight_max = 20
+seed = 0
